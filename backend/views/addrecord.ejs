@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="max-w-2xl border bg-white p-6 mx-auto mt-10 rounded-lg shadow">
+
+        <h1 class="text-2xl font-bold mb-4 text-center">
+            Add User in Database
+        </h1>
+
+        <form action="/user-action" method="POST" class="space-y-4">
+
+            <input
+                type="text"
+                name="name" 
+                placeholder="Enter name"
+                class="border p-2 w-full rounded"
+                required
+            />
+
+            <input
+                type="number"
+                name="age"
+                placeholder="Enter age"
+                class="border p-2 w-full rounded"
+                min="1"
+                required
+            />
+
+            <input
+                type="text"
+                name="place"
+                placeholder="Enter place"
+                class="border p-2 w-full rounded"
+                required
+            />
+
+            <button
+                type="submit"
+                class="p-3 bg-blue-500 hover:bg-blue-600 text-white rounded w-full"
+            >
+                Add Record
+            </button>
+
+        </form>
+
+        <a href="/show" class="text-blue-600 underline block mt-4 text-center">
+            Show All Records
+        </a>
+
+    </div>
+
+</body>
+</html>
